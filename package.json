@@ -1,0 +1,15 @@
+{
+  "name": "vault-bank-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "encrypt": "node manage.js encrypt",
+    "decrypt": "node manage.js decrypt",
+    "reset": "node manage.js reset"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
